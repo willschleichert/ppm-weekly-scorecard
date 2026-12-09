@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>PPM Weekly Scorecard v10_18 Final</title>
+<title>PPM Weekly Scorecard v10_19_2 Final</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Archivo:wght@400;600;800;900&family=Inter:wght@400;500;600&family=Barlow:wght@500;600;700&family=JetBrains+Mono:wght@400;600;800&family=Oswald:wght@700&family=Rajdhani:wght@700&family=Black+Ops+One&family=Teko:wght@700&family=Russo+One&display=swap" rel="stylesheet">
@@ -77,7 +77,7 @@ html, body { background: var(--bg); color: var(--ink); font-family: 'Archivo', s
 #scorecardView.visible { display: block; }
 
 /* Back bar */
-.back-bar { display: none; justify-content: center; align-items: center; gap: 16px; padding: 14px 0 6px; background: #13141a; }
+.back-bar { display: flex; justify-content: center; align-items: center; gap: 16px; padding: 14px 0 6px; background: #13141a; }
 .back-btn { background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.15); color: rgba(255,255,255,0.7); padding: 8px 20px; border-radius: 8px; font-family: 'Archivo', sans-serif; font-size: 13px; font-weight: 600; cursor: pointer; }
 .back-btn:hover { border-color: #1565c0; color: #fff; }
 
@@ -662,13 +662,9 @@ html, body { background: var(--bg); color: var(--ink); font-family: 'Archivo', s
 </style>
 </head>
 <body>
-<div id="denied-screen" style="display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:#0a0e1a;color:#f4f6fb;font-family:Arial,sans-serif;font-size:20px;align-items:center;justify-content:center;z-index:99999;">
-  Access denied.
-</div>
-<div id="main-content" style="display:none;">
 
 <!-- ================== FORM ================== -->
-<div class="form-wrap" id="formView" style="display:none;">
+<div class="form-wrap" id="formView">
   <div class="form-header">
     <div class="kicker">FanDuel · Popular Parlay Module</div>
     <h1>Weekly <span class="accent">Scorecard</span><br>Builder</h1>
@@ -1113,7 +1109,7 @@ Brittney Sykes 4+ Assists</textarea></div>
 </div>
 
 <!-- ================== SCORECARD (FD App Style) ================== -->
-<div id="scorecardView">
+<div id="scorecardView" style="display:none;">
 
   <div class="fd-shell">
 
@@ -2979,50 +2975,60 @@ function attachLsListeners() {
 }
 
 const SCORECARD_DEFAULTS = {
-  "weekLabel": "Nov 23–29, 2026",
-  "prevLabel": "Nov 16–22",
-  "kpi_conv": "12.9",
-  "kpi_conv_p": "10.5",
-  "kpi_cards": "128",
-  "kpi_cards_p": "137",
-  "kpi_bets": "972044",
-  "kpi_bets_p": "591643",
-  "kpi_handle": "8873169.48",
-  "kpi_handle_p": "5320898.58",
-  "kpi_apb": "9.13",
-  "kpi_apb_p": "8.99",
-  "kpi_pnl": "6300114.29",
-  "kpi_pnl_p": "4945242.65",
+  "weekLabel": "Nov 30 – Dec 6, 2026",
+  "prevLabel": "Nov 23–29",
+  "kpi_conv": "10.7",
+  "kpi_conv_p": "12.9",
+  "kpi_cards": "134",
+  "kpi_cards_p": "128",
+  "kpi_bets": "682267",
+  "kpi_bets_p": "972044",
+  "kpi_handle": "6711364.87",
+  "kpi_handle_p": "8873169.48",
+  "kpi_apb": "9.84",
+  "kpi_apb_p": "9.13",
+  "kpi_pnl": "-8203560.92",
+  "kpi_pnl_p": "6300114.29",
   "sp_dyn_0_label": "NFL",
-  "sp_dyn_0_cards": "59",
-  "sp_dyn_0_bets": "836000",
-  "sp_dyn_0_handle": "7702902.48",
-  "sp_dyn_0_apb": "9.21",
-  "sp_dyn_1_label": "NCAAF",
-  "sp_dyn_1_cards": "23",
-  "sp_dyn_1_bets": "69182",
-  "sp_dyn_1_handle": "573394.92",
-  "sp_dyn_1_apb": "8.29",
-  "sp_dyn_2_label": "NBA",
-  "sp_dyn_2_cards": "32",
-  "sp_dyn_2_bets": "51422",
-  "sp_dyn_2_handle": "429721.67",
-  "sp_dyn_2_apb": "8.36",
-  "sp_dyn_3_label": "Soccer",
-  "sp_dyn_3_cards": "9",
-  "sp_dyn_3_bets": "9450",
-  "sp_dyn_3_handle": "121117.78",
-  "sp_dyn_3_apb": "12.82",
-  "sp_dyn_4_label": "NCAAM",
-  "sp_dyn_4_cards": "2",
-  "sp_dyn_4_bets": "3258",
-  "sp_dyn_4_handle": "27850.20",
-  "sp_dyn_4_apb": "8.55",
+  "sp_dyn_0_cards": "42",
+  "sp_dyn_0_bets": "488509",
+  "sp_dyn_0_handle": "4660089.91",
+  "sp_dyn_0_apb": "9.54",
+  "sp_dyn_1_label": "NBA",
+  "sp_dyn_1_cards": "60",
+  "sp_dyn_1_bets": "136658",
+  "sp_dyn_1_handle": "1140764.94",
+  "sp_dyn_1_apb": "8.35",
+  "sp_dyn_2_label": "NCAAF",
+  "sp_dyn_2_cards": "21",
+  "sp_dyn_2_bets": "40719",
+  "sp_dyn_2_handle": "612570.07",
+  "sp_dyn_2_apb": "15.04",
+  "sp_dyn_3_label": "NCAAM",
+  "sp_dyn_3_cards": "4",
+  "sp_dyn_3_bets": "12103",
+  "sp_dyn_3_handle": "214562.25",
+  "sp_dyn_3_apb": "17.73",
+  "sp_dyn_4_label": "UFC",
+  "sp_dyn_4_cards": "3",
+  "sp_dyn_4_bets": "3289",
+  "sp_dyn_4_handle": "76347.32",
+  "sp_dyn_4_apb": "23.21",
   "sp_dyn_5_label": "NHL",
-  "sp_dyn_5_cards": "3",
-  "sp_dyn_5_bets": "2732",
-  "sp_dyn_5_handle": "18182.43",
-  "sp_dyn_5_apb": "6.66",
+  "sp_dyn_5_cards": "1",
+  "sp_dyn_5_bets": "670",
+  "sp_dyn_5_handle": "4575.20",
+  "sp_dyn_5_apb": "6.83",
+  "sp_dyn_6_label": "Soccer",
+  "sp_dyn_6_cards": "2",
+  "sp_dyn_6_bets": "211",
+  "sp_dyn_6_handle": "1151.78",
+  "sp_dyn_6_apb": "5.46",
+  "sp_dyn_7_label": "Boxing",
+  "sp_dyn_7_cards": "1",
+  "sp_dyn_7_bets": "108",
+  "sp_dyn_7_handle": "1303.40",
+  "sp_dyn_7_apb": "12.07",
   "tcb_headline": "",
   "tcb_sport": "",
   "tcb_builder": "",
@@ -3060,139 +3066,129 @@ const SCORECARD_DEFAULTS = {
   "weeklyNotes_9": "",
   "notesPillLabel_10": "",
   "weeklyNotes_10": "",
-  "tm_brian_bentley_ytd_cards": "41",
+  "tm_brian_bentley_ytd_cards": "46",
   "tm_brian_bentley_ytd_wins": "2",
-  "tm_brian_bentley_ytd_bets": "59087",
-  "tm_brian_bentley_ytd_handle": "437721",
+  "tm_brian_bentley_ytd_bets": "67497",
+  "tm_brian_bentley_ytd_handle": "499058",
   "tm_brian_bentley_ytd_money": "235084",
-  "tm_brian_bentley_weekly_cards": "6,1,4,5,1",
-  "tm_brian_bentley_weekly_wins": "1,1,0,0,0",
-  "tm_brian_bentley_weekly_bets": "8,845/478/3,658/3,547/395",
-  "tm_brian_bentley_weekly_handle": "71,287/4,390/26,123/29,897/2,840",
-  "tm_chad_rowley_ytd_cards": "275",
-  "tm_chad_rowley_ytd_wins": "16",
-  "tm_chad_rowley_ytd_bets": "1036837",
-  "tm_chad_rowley_ytd_handle": "9784367",
-  "tm_chad_rowley_ytd_money": "5915745",
-  "tm_chad_rowley_weekly_cards": "6,13,9,0,4",
-  "tm_chad_rowley_weekly_wins": "0,2,0,0,0",
-  "tm_chad_rowley_weekly_bets": "10,654/44,903/12,282/0/5,883",
-  "tm_chad_rowley_weekly_handle": "81,456/548,213/161,578/0/44,302",
-  "tm_connor_shaw_ytd_cards": "67",
+  "tm_brian_bentley_weekly_cards": "1,4,5,1,5",
+  "tm_brian_bentley_weekly_wins": "1,0,0,0,0",
+  "tm_brian_bentley_weekly_bets": "478/3,658/3,547/395/8,410",
+  "tm_brian_bentley_weekly_handle": "4,390/26,123/29,897/2,840/61,337",
+  "tm_chad_rowley_ytd_cards": "283",
+  "tm_chad_rowley_ytd_wins": "17",
+  "tm_chad_rowley_ytd_bets": "1054524",
+  "tm_chad_rowley_ytd_handle": "10167012",
+  "tm_chad_rowley_ytd_money": "6161513",
+  "tm_chad_rowley_weekly_cards": "13,9,0,4,7",
+  "tm_chad_rowley_weekly_wins": "2,0,0,0,1",
+  "tm_chad_rowley_weekly_bets": "44,903/12,282/0/5,883/17,258",
+  "tm_chad_rowley_weekly_handle": "548,213/161,578/0/44,302/379,438",
+  "tm_connor_shaw_ytd_cards": "75",
   "tm_connor_shaw_ytd_wins": "2",
-  "tm_connor_shaw_ytd_bets": "141571",
-  "tm_connor_shaw_ytd_handle": "1374579",
+  "tm_connor_shaw_ytd_bets": "162220",
+  "tm_connor_shaw_ytd_handle": "1545483",
   "tm_connor_shaw_ytd_money": "116819",
-  "tm_connor_shaw_weekly_cards": "10,10,8,10,7",
-  "tm_connor_shaw_weekly_wins": "0,0,0,0,1",
-  "tm_connor_shaw_weekly_bets": "20,336/20,193/23,067/20,268/12,552",
-  "tm_connor_shaw_weekly_handle": "147,754/273,364/191,051/164,041/106,267",
-  "tm_dylan_mendelowitz_ytd_cards": "73",
+  "tm_connor_shaw_weekly_cards": "10,8,10,7,8",
+  "tm_connor_shaw_weekly_wins": "0,0,0,1,0",
+  "tm_connor_shaw_weekly_bets": "20,193/23,067/20,268/12,552/20,649",
+  "tm_connor_shaw_weekly_handle": "273,364/191,051/164,041/106,267/170,904",
+  "tm_dylan_mendelowitz_ytd_cards": "77",
   "tm_dylan_mendelowitz_ytd_wins": "4",
-  "tm_dylan_mendelowitz_ytd_bets": "312104",
-  "tm_dylan_mendelowitz_ytd_handle": "2508319",
+  "tm_dylan_mendelowitz_ytd_bets": "313560",
+  "tm_dylan_mendelowitz_ytd_handle": "2520051",
   "tm_dylan_mendelowitz_ytd_money": "1066747",
-  "tm_dylan_mendelowitz_weekly_cards": "6,3,4,3,0",
-  "tm_dylan_mendelowitz_weekly_wins": "1,1,0,0,0",
-  "tm_dylan_mendelowitz_weekly_bets": "55,317/1,659/14,113/25,136/0",
-  "tm_dylan_mendelowitz_weekly_handle": "380,006/20,135/99,340/165,308/0",
-  "tm_eric_milam_ytd_cards": "592",
+  "tm_dylan_mendelowitz_weekly_cards": "3,4,3,0,4",
+  "tm_dylan_mendelowitz_weekly_wins": "1,0,0,0,0",
+  "tm_dylan_mendelowitz_weekly_bets": "1,659/14,113/25,136/0/1,456",
+  "tm_dylan_mendelowitz_weekly_handle": "20,135/99,340/165,308/0/11,732",
+  "tm_eric_milam_ytd_cards": "602",
   "tm_eric_milam_ytd_wins": "40",
-  "tm_eric_milam_ytd_bets": "2143695",
-  "tm_eric_milam_ytd_handle": "17734881",
+  "tm_eric_milam_ytd_bets": "2207228",
+  "tm_eric_milam_ytd_handle": "18283024",
   "tm_eric_milam_ytd_money": "15525630",
-  "tm_eric_milam_weekly_cards": "14,13,10,9,6",
-  "tm_eric_milam_weekly_wins": "1,0,3,0,1",
-  "tm_eric_milam_weekly_bets": "71,103/93,518/35,066/59,299/50,351",
-  "tm_eric_milam_weekly_handle": "576,276/737,549/254,418/481,892/370,162",
-  "tm_justin_petrille_ytd_cards": "199",
+  "tm_eric_milam_weekly_cards": "13,10,9,6,10",
+  "tm_eric_milam_weekly_wins": "0,3,0,1,0",
+  "tm_eric_milam_weekly_bets": "93,518/35,066/59,299/50,351/63,533",
+  "tm_eric_milam_weekly_handle": "737,549/254,418/481,892/370,162/548,142",
+  "tm_justin_petrille_ytd_cards": "208",
   "tm_justin_petrille_ytd_wins": "8",
-  "tm_justin_petrille_ytd_bets": "439113",
-  "tm_justin_petrille_ytd_handle": "3559168",
+  "tm_justin_petrille_ytd_bets": "508452",
+  "tm_justin_petrille_ytd_handle": "4083968",
   "tm_justin_petrille_ytd_money": "1162786",
-  "tm_justin_petrille_weekly_cards": "9,7,10,11,12",
+  "tm_justin_petrille_weekly_cards": "7,10,11,12,9",
   "tm_justin_petrille_weekly_wins": "0,0,0,0,0",
-  "tm_justin_petrille_weekly_bets": "24,718/41,766/20,526/24,696/76,110",
-  "tm_justin_petrille_weekly_handle": "179,573/312,118/144,249/171,809/653,327",
-  "tm_ky_coony_ytd_cards": "543",
-  "tm_ky_coony_ytd_wins": "38",
-  "tm_ky_coony_ytd_bets": "1457328",
-  "tm_ky_coony_ytd_handle": "12615796",
-  "tm_ky_coony_ytd_money": "9575761",
-  "tm_ky_coony_weekly_cards": "17,10,9,14,8",
-  "tm_ky_coony_weekly_wins": "2,0,0,1,0",
-  "tm_ky_coony_weekly_bets": "65,949/71,081/88,526/62,178/34,648",
-  "tm_ky_coony_weekly_handle": "515,509/593,580/890,157/570,098/295,353",
-  "tm_matt_campion_ytd_cards": "394",
-  "tm_matt_campion_ytd_wins": "22",
-  "tm_matt_campion_ytd_bets": "668185",
-  "tm_matt_campion_ytd_handle": "5961655",
-  "tm_matt_campion_ytd_money": "2644801",
-  "tm_matt_campion_weekly_cards": "6,7,6,8,3",
-  "tm_matt_campion_weekly_wins": "0,1,1,0,1",
-  "tm_matt_campion_weekly_bets": "19,507/2,825/7,294/7,454/3,259",
-  "tm_matt_campion_weekly_handle": "164,169/20,471/62,392/54,922/31,042",
-  "tm_ryan_hardgrove_ytd_cards": "434",
+  "tm_justin_petrille_weekly_bets": "41,766/20,526/24,696/76,110/69,339",
+  "tm_justin_petrille_weekly_handle": "312,118/144,249/171,809/653,327/524,799",
+  "tm_ky_coony_ytd_cards": "555",
+  "tm_ky_coony_ytd_wins": "40",
+  "tm_ky_coony_ytd_bets": "1545319",
+  "tm_ky_coony_ytd_handle": "13492910",
+  "tm_ky_coony_ytd_money": "23612107",
+  "tm_ky_coony_weekly_cards": "10,9,14,8,12",
+  "tm_ky_coony_weekly_wins": "0,0,1,0,2",
+  "tm_ky_coony_weekly_bets": "71,081/88,526/62,178/34,648/87,991",
+  "tm_ky_coony_weekly_handle": "593,580/890,157/570,098/295,353/877,114",
+  "tm_matt_campion_ytd_cards": "398",
+  "tm_matt_campion_ytd_wins": "23",
+  "tm_matt_campion_ytd_bets": "673490",
+  "tm_matt_campion_ytd_handle": "6015279",
+  "tm_matt_campion_ytd_money": "2754051",
+  "tm_matt_campion_weekly_cards": "7,6,8,3,4",
+  "tm_matt_campion_weekly_wins": "1,1,0,1,1",
+  "tm_matt_campion_weekly_bets": "2,825/7,294/7,454/3,259/5,305",
+  "tm_matt_campion_weekly_handle": "20,471/62,392/54,922/31,042/53,624",
+  "tm_ryan_hardgrove_ytd_cards": "444",
   "tm_ryan_hardgrove_ytd_wins": "30",
-  "tm_ryan_hardgrove_ytd_bets": "668476",
-  "tm_ryan_hardgrove_ytd_handle": "6088372",
+  "tm_ryan_hardgrove_ytd_bets": "695620",
+  "tm_ryan_hardgrove_ytd_handle": "6299351",
   "tm_ryan_hardgrove_ytd_money": "3016175",
-  "tm_ryan_hardgrove_weekly_cards": "10,13,14,12,12",
-  "tm_ryan_hardgrove_weekly_wins": "2,0,2,0,1",
-  "tm_ryan_hardgrove_weekly_bets": "24,106/16,740/27,479/13,061/28,186",
-  "tm_ryan_hardgrove_weekly_handle": "266,991/149,852/347,774/168,182/210,786",
-  "tm_shane_mccabe_ytd_cards": "85",
-  "tm_shane_mccabe_ytd_wins": "5",
-  "tm_shane_mccabe_ytd_bets": "67157",
-  "tm_shane_mccabe_ytd_handle": "507186",
-  "tm_shane_mccabe_ytd_money": "524642",
-  "tm_shane_mccabe_weekly_cards": "6,13,5,7,10",
-  "tm_shane_mccabe_weekly_wins": "2,1,0,1,1",
-  "tm_shane_mccabe_weekly_bets": "2,993/11,990/1,771/2,487/6,786",
-  "tm_shane_mccabe_weekly_handle": "23,296/99,588/10,933/19,153/47,204",
-  "tm_will_schleichert_ytd_cards": "1284",
+  "tm_ryan_hardgrove_weekly_cards": "13,14,12,12,10",
+  "tm_ryan_hardgrove_weekly_wins": "0,2,0,1,0",
+  "tm_ryan_hardgrove_weekly_bets": "16,740/27,479/13,061/28,186/27,144",
+  "tm_ryan_hardgrove_weekly_handle": "149,852/347,774/168,182/210,786/210,979",
+  "tm_shane_mccabe_ytd_cards": "89",
+  "tm_shane_mccabe_ytd_wins": "6",
+  "tm_shane_mccabe_ytd_bets": "71268",
+  "tm_shane_mccabe_ytd_handle": "534831",
+  "tm_shane_mccabe_ytd_money": "547289",
+  "tm_shane_mccabe_weekly_cards": "13,5,7,10,4",
+  "tm_shane_mccabe_weekly_wins": "1,0,1,1,1",
+  "tm_shane_mccabe_weekly_bets": "11,990/1,771/2,487/6,786/4,111",
+  "tm_shane_mccabe_weekly_handle": "99,588/10,933/19,153/47,204/27,645",
+  "tm_will_schleichert_ytd_cards": "1304",
   "tm_will_schleichert_ytd_wins": "61",
-  "tm_will_schleichert_ytd_bets": "8345601",
-  "tm_will_schleichert_ytd_handle": "74189192",
+  "tm_will_schleichert_ytd_bets": "8446953",
+  "tm_will_schleichert_ytd_handle": "75196397",
   "tm_will_schleichert_ytd_money": "45845045",
-  "tm_will_schleichert_weekly_cards": "21,22,23,14,21",
-  "tm_will_schleichert_weekly_wins": "0,3,3,0,1",
-  "tm_will_schleichert_weekly_bets": "107,478/186,962/252,830/98,855/302,869",
-  "tm_will_schleichert_weekly_handle": "903,352/1,764,740/2,861,548/879,360/2,916,479",
-  "tm_zack_leggett_ytd_cards": "261",
+  "tm_will_schleichert_weekly_cards": "22,23,14,21,20",
+  "tm_will_schleichert_weekly_wins": "3,3,0,1,0",
+  "tm_will_schleichert_weekly_bets": "186,962/252,830/98,855/302,869/101,352",
+  "tm_will_schleichert_weekly_handle": "1,764,740/2,861,548/879,360/2,916,479/1,007,205",
+  "tm_zack_leggett_ytd_cards": "262",
   "tm_zack_leggett_ytd_wins": "24",
-  "tm_zack_leggett_ytd_bets": "322657",
-  "tm_zack_leggett_ytd_handle": "3129860",
+  "tm_zack_leggett_ytd_bets": "323413",
+  "tm_zack_leggett_ytd_handle": "3134928",
   "tm_zack_leggett_ytd_money": "1973177",
-  "tm_zack_leggett_weekly_cards": "2,0,1,1,1",
+  "tm_zack_leggett_weekly_cards": "0,1,1,1,1",
   "tm_zack_leggett_weekly_wins": "0,0,0,0,0",
-  "tm_zack_leggett_weekly_bets": "1,629/0/63/1,207/2,812",
-  "tm_zack_leggett_weekly_handle": "13,541/0/633/10,036/22,244",
-  "tm_zara_broomby_ytd_cards": "152",
+  "tm_zack_leggett_weekly_bets": "0/63/1,207/2,812/756",
+  "tm_zack_leggett_weekly_handle": "0/633/10,036/22,244/5,067",
+  "tm_zara_broomby_ytd_cards": "163",
   "tm_zara_broomby_ytd_wins": "6",
-  "tm_zara_broomby_ytd_bets": "671205",
-  "tm_zara_broomby_ytd_handle": "5893076",
+  "tm_zara_broomby_ytd_bets": "694459",
+  "tm_zara_broomby_ytd_handle": "6078672",
   "tm_zara_broomby_ytd_money": "666403",
-  "tm_zara_broomby_weekly_cards": "11,10,13,14,14",
-  "tm_zara_broomby_weekly_wins": "1,0,1,0,0",
-  "tm_zara_broomby_weekly_bets": "79,613/26,485/63,215/60,879/62,812",
-  "tm_zara_broomby_weekly_handle": "694,577/225,281/503,736/583,674/545,170",
-  "__winnersList__": "[{\"betType\":\"SGP\",\"matchup\":\"SEA @ SF\",\"odds\":\"+295\",\"bets\":\"12355\",\"payout\":\"776731.37\",\"narrative\":\"Red Zone Royalty: Two playmakers with a nose for the end zone eye Sunday afternoon scores\",\"builder\":\"Will Schleichert\",\"legs\":\"Christian McCaffrey Any Time Touchdown Scorer\\nJaxon Smith-Njigba Any Time Touchdown Scorer\",\"isCody\":false},{\"betType\":\"Parlay\",\"matchup\":\"\",\"odds\":\"+1100\",\"bets\":\"8530\",\"payout\":\"762398.56\",\"narrative\":\"Tail the Real Community Picks, built by Real App members!\",\"builder\":\"Real App\",\"legs\":\"Tennessee -13.5\\nAuburn +14.5\\nHouston ML\\nOregon State ML\",\"isCody\":false},{\"betType\":\"SGP+\",\"matchup\":\"\",\"odds\":\"+354\",\"bets\":\"5659\",\"payout\":\"182951.24\",\"narrative\":\"Five-Time Pro Bowler Rob Gronkowski is backing these players to ball out on Sunday!\",\"builder\":\"Gronk\",\"legs\":\"Bijan Robinson 70+ Alt Rushing Yds\\nJaxon Smith-Njigba 90+ Alt Receiving Yds\\nChristian McCaffrey Any Time Touchdown Scorer\",\"isCody\":false},{\"betType\":\"SGP\",\"matchup\":\"NE @ LAC\",\"odds\":\"+890\",\"bets\":\"1629\",\"payout\":\"118358.16\",\"narrative\":\"Back in Business: Pats seek a bounce-back win as Stevenson & Hampton eye TDs\",\"builder\":\"Shane McCabe\",\"legs\":\"New England Patriots Moneyline\\nRhamondre Stevenson Any Time Touchdown Scorer\\nOmarion Hampton Any Time Touchdown Scorer\",\"isCody\":false},{\"betType\":\"Parlay\",\"matchup\":\"\",\"odds\":\"+934\",\"bets\":\"1508\",\"payout\":\"108209.78\",\"narrative\":\"The Friday Five: Five squads aim to beat the spread by a touchdown or more\",\"builder\":\"Connor Shaw\",\"legs\":\"Florida -5.5 Alt Spread\\nNorth Dakota State -5.5 Alt Spread\\nNew Mexico -5.5 Alt Spread\\nTexas -5.5 Alt Spread\\nWisconsin -5.5 Alt Spread\",\"isCody\":false},{\"betType\":\"SGP\",\"matchup\":\"Auburn @ Alabama\",\"odds\":\"+864\",\"bets\":\"924\",\"payout\":\"80829.10\",\"narrative\":\"Iron Bowl Ground War: Hill & Brown each rush for 40+ yards & find paydirt\",\"builder\":\"Ryan Hardgrove\",\"legs\":\"Daniel Hill Any Time Touchdown Scorer\\nByrum Brown Any Time Touchdown Scorer\\nDaniel Hill 40+ Alt Rushing Yds\\nByrum Brown 40+ Alt Rushing Yds\",\"isCody\":false},{\"betType\":\"SGP\",\"matchup\":\"DET @ ORL\",\"odds\":\"+560\",\"bets\":\"786\",\"payout\":\"54117.17\",\"narrative\":\"Smooth Sixes: Franz & Ausar each pick up 6+ rebounds and 6+ assists\",\"builder\":\"Matt Campion\",\"legs\":\"Franz Wagner 6+ Rebounds\\nAusar Thompson 6+ Rebounds\\nFranz Wagner 6+ Assists\\nAusar Thompson 6+ Assists\",\"isCody\":false},{\"betType\":\"Parlay\",\"matchup\":\"\",\"odds\":\"+1135\",\"bets\":\"538\",\"payout\":\"45090.26\",\"narrative\":\"Century Club: Bijan & JT look to join forces for 100+ Rush Yds apiece\",\"builder\":\"Eric Milam\",\"legs\":\"Bijan Robinson 100+ Alt Rushing Yds\\nJonathan Taylor 100+ Alt Rushing Yds\",\"isCody\":false},{\"betType\":\"Parlay\",\"matchup\":\"\",\"odds\":\"+264\",\"bets\":\"338\",\"payout\":\"8851.74\",\"narrative\":\"Tail Blake’s Friday Parlay and watch the NBA slate on Prime!\",\"builder\":\"Blake Griffin\",\"legs\":\"Miami Heat Moneyline\\nSan Antonio Spurs Moneyline\",\"isCody\":false}]",
-  "__popularCardsList__": "[{\"betType\":\"SGP\",\"matchup\":\"GB @ LAR\",\"odds\":\"+4410\",\"bets\":\"34967\",\"handle\":\"313475.68\",\"payout\":\"0.00\",\"narrative\":\"Pre-Party Paydirt: TD threats look to light up the scoreboard as the holiday weekend begins\",\"builder\":\"Will Schleichert\",\"legs\":\"Kyren Williams Any Time Touchdown Scorer\\nBlake Corum Any Time Touchdown Scorer\\nChristian Watson Any Time Touchdown Scorer\\nMatthew Golden Any Time Touchdown Scorer\",\"isCody\":false},{\"betType\":\"SGP\",\"matchup\":\"DAL @ DEN\",\"odds\":\"+4070\",\"bets\":\"7937\",\"handle\":\"61696.04\",\"payout\":\"0.00\",\"narrative\":\"Dynamic Duos: Back these two duos to pile up PRA in Mile High's NBA Cup showdown.\",\"builder\":\"Ky Coony\",\"legs\":\"Nikola Jokic 50+ PRA\\nCooper Flagg 45+ PRA\\nJamal Murray 40+ PRA\\nKyrie Irving 35+ PRA\",\"isCody\":false},{\"betType\":\"Parlay\",\"matchup\":\"\",\"odds\":\"+4553\",\"bets\":\"17142\",\"handle\":\"123445.28\",\"payout\":\"0.00\",\"narrative\":\"Fifty Piece Special: Three squads serve up 50+ points each to end the regular season\",\"builder\":\"Eric Milam\",\"legs\":\"Georgia - Team to Score 50+ Points\\nWake Forest - Team to Score 50+ Points\\nBoise State - Team to Score 50+ Points\",\"isCody\":false},{\"betType\":\"SGP\",\"matchup\":\"VGK @ EDM\",\"odds\":\"+2973\",\"bets\":\"1421\",\"handle\":\"9618.56\",\"payout\":\"0.00\",\"narrative\":\"Lamp Lighters: Pick these playmakers to tickle the twine on Tuesday night\",\"builder\":\"Will Schleichert\",\"legs\":\"Connor McDavid Anytime Goal Scorer\\nLeon Draisaitl Anytime Goal Scorer\\nJack Eichel Anytime Goal Scorer\\nMark Stone Anytime Goal Scorer\",\"isCody\":false}]",
-  "__sportDrawers__": "[{\"label\":\"NFL\",\"cards\":\"59\",\"bets\":\"836000\",\"handle\":\"7702902.48\",\"apb\":\"9.21\"},{\"label\":\"NCAAF\",\"cards\":\"23\",\"bets\":\"69182\",\"handle\":\"573394.92\",\"apb\":\"8.29\"},{\"label\":\"NBA\",\"cards\":\"32\",\"bets\":\"51422\",\"handle\":\"429721.67\",\"apb\":\"8.36\"},{\"label\":\"Soccer\",\"cards\":\"9\",\"bets\":\"9450\",\"handle\":\"121117.78\",\"apb\":\"12.82\"},{\"label\":\"NCAAM\",\"cards\":\"2\",\"bets\":\"3258\",\"handle\":\"27850.20\",\"apb\":\"8.55\"},{\"label\":\"NHL\",\"cards\":\"3\",\"bets\":\"2732\",\"handle\":\"18182.43\",\"apb\":\"6.66\"}]",
+  "tm_zara_broomby_weekly_cards": "10,13,14,14,11",
+  "tm_zara_broomby_weekly_wins": "0,1,0,0,0",
+  "tm_zara_broomby_weekly_bets": "26,485/63,215/60,879/62,812/23,254",
+  "tm_zara_broomby_weekly_handle": "225,281/503,736/583,674/545,170/185,596",
+  "__winnersList__": "[{\"betType\":\"SGP\",\"matchup\":\"CAR @ TB\",\"odds\":\"+3643\",\"bets\":\"33497\",\"payout\":\"13826088.83\",\"narrative\":\"Seeing Double: Irving & Hubbard each eye 2+ TDs after multiple multi-score games this season\",\"builder\":\"Ky Coony\",\"legs\":\"Chuba Hubbard to Score 2+ Touchdowns\\nBucky Irving to Score 2+ Touchdowns\",\"isCody\":false},{\"betType\":\"Parlay\",\"matchup\":\"\",\"odds\":\"+300\",\"bets\":\"2660\",\"payout\":\"210257.04\",\"narrative\":\"Closing Act: Pick these fighters to win the final 3 bouts, capped by Kopylov on short notice.\",\"builder\":\"Ky Coony\",\"legs\":\"Roman Kopylov Moneyline\\nIan Machado Garry Moneyline\",\"isCody\":false},{\"betType\":\"SGP\",\"matchup\":\"Texas vs Georgia\",\"odds\":\"+2320\",\"bets\":\"1361\",\"payout\":\"245768.04\",\"narrative\":\"Dawgs On Top: Georgia wins the SEC in ATL as Phillips, Stockton and Arch all find paydirt\",\"builder\":\"Chad Rowley\",\"legs\":\"Georgia (-6.5) Alternate Spread\\nDwight Phillips Jr. Any Time Touchdown Scorer\\nGunner Stockton Any Time Touchdown Scorer\\nArch Manning Any Time Touchdown Scorer\",\"isCody\":false},{\"betType\":\"Parlay\",\"matchup\":\"\",\"odds\":\"+1177\",\"bets\":\"852\",\"payout\":\"109249.96\",\"narrative\":\"Road Warriors: These teams pick up Ws away from home in Tuesday's SEC/ACC Challenge\",\"builder\":\"Matt Campion\",\"legs\":\"Arkansas Moneyline\\nDuke Moneyline\\nTexas Moneyline\",\"isCody\":false},{\"betType\":\"Parlay\",\"matchup\":\"\",\"odds\":\"+326\",\"bets\":\"674\",\"payout\":\"22325.03\",\"narrative\":\"Tail Todd McShay's CFB parlay for Week 14!\",\"builder\":\"Todd McShay\",\"legs\":\"Wake Forest (+4.5) Alternate Spread\\nGeorgia (-6.5) Alternate Spread\\nUCLA (+17.5) Alternate Spread\",\"isCody\":false},{\"betType\":\"SGP\",\"matchup\":\"WAS @ TEN\",\"odds\":\"+1004\",\"bets\":\"375\",\"payout\":\"22647.03\",\"narrative\":\"Ground Control: Croskey-Merritt commands the turf as Tate takes to the skies\",\"builder\":\"Shane McCabe\",\"legs\":\"Jacory Croskey-Merritt Any Time Touchdown Scorer\\nCarnell Tate Any Time Touchdown Scorer\\nJacory Croskey-Merritt 40+ Alt Rushing Yds\\nCarnell Tate 60+ Alt Receiving Yds\",\"isCody\":false}]",
+  "__popularCardsList__": "[{\"betType\":\"SGP\",\"matchup\":\"KC @ LAR\",\"odds\":\"+4086\",\"bets\":\"51938\",\"handle\":\"483590.66\",\"payout\":\"0.00\",\"narrative\":\"Are you riding with the Boys?! Bet their TNF Chiefs-Rams SGP\",\"builder\":\"Bussin' with the Boys\",\"legs\":\"Kenneth Walker III Any Time Touchdown Scorer\\nBlake Corum Any Time Touchdown Scorer\\nKyren Williams Any Time Touchdown Scorer\\nEmmett Johnson Any Time Touchdown Scorer\",\"isCody\":false},{\"betType\":\"Parlay\",\"matchup\":\"\",\"odds\":\"+1499\",\"bets\":\"11249\",\"handle\":\"87520.65\",\"payout\":\"0.00\",\"narrative\":\"Cup for Grabs: Take these teams to punch their tickets to the NBA Cup semifinals\",\"builder\":\"Will Schleichert\",\"legs\":\"Philadelphia 76ers Moneyline\\nSan Antonio Spurs Moneyline\\nDetroit Pistons Moneyline\\nMemphis Grizzlies Moneyline\",\"isCody\":false},{\"betType\":\"Parlay\",\"matchup\":\"\",\"odds\":\"+451\",\"bets\":\"7696\",\"handle\":\"91406.91\",\"payout\":\"0.00\",\"narrative\":\"Tail the Real Community Picks, built by Real App members!\",\"builder\":\"Real App\",\"legs\":\"Miami Florida Moneyline\\nGeorgia -7.5 Spread\\nIndiana -13.5 Spread\",\"isCody\":false},{\"betType\":\"SGP\",\"matchup\":\"OTT @ NSH\",\"odds\":\"+2064\",\"bets\":\"670\",\"handle\":\"4575.20\",\"payout\":\"0.00\",\"narrative\":\"Goal-Oriented: Skilled skaters look to light the lamp in a Monday matinee\",\"builder\":\"Will Schleichert\",\"legs\":\"Tim Stützle Anytime Goal Scorer\\nSteven Stamkos Anytime Goal Scorer\\nFilip Forsberg Anytime Goal Scorer\",\"isCody\":false}]",
+  "__sportDrawers__": "[{\"label\":\"NFL\",\"cards\":\"42\",\"bets\":\"488509\",\"handle\":\"4660089.91\",\"apb\":\"9.54\"},{\"label\":\"NBA\",\"cards\":\"60\",\"bets\":\"136658\",\"handle\":\"1140764.94\",\"apb\":\"8.35\"},{\"label\":\"NCAAF\",\"cards\":\"21\",\"bets\":\"40719\",\"handle\":\"612570.07\",\"apb\":\"15.04\"},{\"label\":\"NCAAM\",\"cards\":\"4\",\"bets\":\"12103\",\"handle\":\"214562.25\",\"apb\":\"17.73\"},{\"label\":\"UFC\",\"cards\":\"3\",\"bets\":\"3289\",\"handle\":\"76347.32\",\"apb\":\"23.21\"},{\"label\":\"NHL\",\"cards\":\"1\",\"bets\":\"670\",\"handle\":\"4575.20\",\"apb\":\"6.83\"},{\"label\":\"Soccer\",\"cards\":\"2\",\"bets\":\"211\",\"handle\":\"1151.78\",\"apb\":\"5.46\"},{\"label\":\"Boxing\",\"cards\":\"1\",\"bets\":\"108\",\"handle\":\"1303.40\",\"apb\":\"12.07\"}]",
   "__notesHidden__": "[2,3,10,4]",
   "__exportVersion__": "v4",
-  "__exportDate__": "2026-12-02",
-  "sp_dyn_6_label": "",
-  "sp_dyn_6_cards": "",
-  "sp_dyn_6_bets": "",
-  "sp_dyn_6_handle": "",
-  "sp_dyn_6_apb": "",
-  "sp_dyn_7_label": "",
-  "sp_dyn_7_cards": "",
-  "sp_dyn_7_bets": "",
-  "sp_dyn_7_handle": "",
-  "sp_dyn_7_apb": "",
+  "__exportDate__": "2026-12-09",
   "sp_dyn_8_label": "",
   "sp_dyn_8_cards": "",
   "sp_dyn_8_bets": "",
@@ -3206,7 +3202,7 @@ const SCORECARD_DEFAULTS = {
 };;
 
 updatePayoutSum();
-// v10_18 startup sequence: clear stale localStorage → lsLoad → build dynamic elements → apply SCORECARD_DEFAULTS last
+// v10_19_2 startup sequence: clear stale localStorage → lsLoad → build dynamic elements → apply SCORECARD_DEFAULTS last
 localStorage.removeItem('ppm_scorecard_autosave');
 lsLoad();
 buildTeamHistoryForm();
@@ -3216,9 +3212,6 @@ restoreFormValues(SCORECARD_DEFAULTS);
 updateUndoBtn();
 // Attach auto-save listeners after form is built
 attachLsListeners();
-
-// GitHub export: render scorecard on load
-generateScorecard();
 
 // Auto-snapshot every 60 seconds while editing
 setInterval(() => {
@@ -3234,19 +3227,6 @@ setInterval(() => {
     }
   }
 }, 60000);
-</script>
-</div><!-- /main-content -->
-<script>
-  (function() {
-    const correct = "modsquad";
-    const entered = prompt("🔒 Enter password to access the PPM Scorecard:");
-    if (entered === correct) {
-      document.getElementById("main-content").style.display = "block";
-    } else {
-      var d = document.getElementById("denied-screen");
-      d.style.display = "flex";
-    }
-  })();
 </script>
 </body>
 </html>
